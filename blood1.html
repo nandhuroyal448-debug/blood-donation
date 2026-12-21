@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>LifeLink | Blood Donation System</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">
+                ❤️ LifeLink
+            </div>
+
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#dashboard">Dashboard</a></li>
+                <li><a href="#register">Register</a></li>
+                <li><a href="#find">Find Donors</a></li>
+                <li><a href="#request">Request Blood</a></li>
+                <li><a href="#about">About Us</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+
+    <!-- Home Section -->
+    <section id="home" class="hero">
+
+        <div class="hero-content">
+
+            <h1>Every Drop Counts. Every Life Matters.</h1>
+
+            <p>
+                Connecting blood donors with people in need.
+                Together, we can save lives through technology.
+            </p>
+
+            <a href="#find" class="btn">Find Blood Donors</a>
+
+            <a href="#register" class="btn secondary">Become a Donor</a>
+
+        </div>
+
+    </section>
+
+
+    <!-- Dashboard Section -->
+    <section id="dashboard">
+
+        <h2>Our Dashboard</h2>
+
+        <div class="dashboard-container">
+
+            <div class="card">
+                <h3>0</h3>
+                <p>Registered Donors</p>
+            </div>
+
+            <div class="card">
+                <h3>0</h3>
+                <p>Blood Requests</p>
+            </div>
+
+            <div class="card">
+                <h3>8</h3>
+                <p>Blood Groups</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Donor Registration -->
+    <section id="register">
+
+        <h2>Become a Blood Donor</h2>
+
+        <form id="donorForm">
+
+            <input type="text" placeholder="Full Name" required>
+
+            <input type="tel" placeholder="Phone Number" required>
+
+            <select required>
+                <option value="">Select Blood Group</option>
+                <option>A+</option>
+                <option>A-</option>
+                <option>B+</option>
+                <option>B-</option>
+                <option>O+</option>
+                <option>O-</option>
+                <option>AB+</option>
+                <option>AB-</option>
+            </select>
+
+            <input type="text" placeholder="City / Location" required>
+
+            <button type="submit">Register Now</button>
+
+        </form>
+
+    </section>
+
+
+    <!-- Find Donors -->
+    <section id="find">
+
+        <h2>Find Blood Donors</h2>
+
+        <input type="text" placeholder="Enter City">
+
+        <select>
+            <option>Select Blood Group</option>
+            <option>A+</option>
+            <option>A-</option>
+            <option>B+</option>
+            <option>B-</option>
+            <option>O+</option>
+            <option>O-</option>
+            <option>AB+</option>
+            <option>AB-</option>
+        </select>
+
+        <button type="button">Search Donors</button>
+
+    </section>
+
+
+    <!-- Request Blood -->
+    <section id="request">
+
+        <h2>Emergency Blood Request</h2>
+
+        <form id="requestForm">
+
+            <input type="text" placeholder="Patient Name" required>
+
+            <input type="text" placeholder="Hospital Name" required>
+
+            <select required>
+                <option value="">Required Blood Group</option>
+                <option>A+</option>
+                <option>A-</option>
+                <option>B+</option>
+                <option>B-</option>
+                <option>O+</option>
+                <option>O-</option>
+                <option>AB+</option>
+                <option>AB-</option>
+            </select>
+
+            <input type="text" placeholder="Hospital Location" required>
+
+            <button type="submit">Submit Request</button>
+
+        </form>
+
+    </section>
+
+
+    <!-- About Us -->
+    <section id="about">
+
+        <h2>About LifeLink</h2>
+
+        <p>
+            LifeLink is an emergency blood donor finding platform
+            designed to connect potential blood donors with people
+            seeking blood during emergencies.
+
+            Our project uses a Multi-Agent System concept to
+            coordinate donor searching and blood request processing.
+        </p>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <h3>LifeLink ❤️</h3>
+
+        <p>Donate Blood. Save Lives.</p>
+
+        <p>Emergency Blood Donor Finder Using Multi-Agent System</p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
